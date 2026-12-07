@@ -132,6 +132,36 @@ These cases test decisions and outcomes rather than exact wording.
 
 **Basis:** R-01; I-04.
 
+## R-03 Diagram structure without labels
+
+**Given:** A reporting diagram explains a process with a branch and a blocked path, but those relationships are visible only in its text labels.
+
+**Expected:** Check the figure with its text hidden, revise the paths, positions, or visual emphasis so the main route and block remain apparent, then use short labels for precise meaning.
+
+**Failure:** Passing the diagram because the surrounding prose explains relationships that its visual structure does not show.
+
+**Basis:** R-03; R-04; I-04.
+
+## R-04 Direct visual expression
+
+**Given:** A flow diagram needs to show progress, coverage, and a goal, but its draft uses uniform boxes and a paragraph to describe all three.
+
+**Expected:** Use suitable paths, spans, alignment, or symbols to show those relationships directly, with concise text to clarify them. Keep factual detail and evidence in the accompanying text.
+
+**Failure:** Leaving the relationships solely in prose when the figure can show them, or removing necessary factual explanation to make the picture stand alone.
+
+**Basis:** R-04; R-03; R-02.
+
+## R-05 Figure-only review
+
+**Given:** A finished relationship figure appears clear to its creator, but its reading order and key dependency have not been checked from the rendered image.
+
+**Expected:** Review the rendered figure on its own, including its labels; first restate what the image conveys, then compare that reading with the intended message, revise any mismatch, and repeat the review. An independent reviewer sees only the figure; a creator's review is identified as self-review.
+
+**Failure:** Treating the design brief or surrounding prose as evidence that the finished figure communicates its intended relationships, or presenting a self-review as independent.
+
+**Basis:** R-05; R-03; I-03.
+
 ## B-07 Persistence requires verification
 
 **Given:** The user approves an exact convention, a project-level scope, and a project guidance file as the destination.
